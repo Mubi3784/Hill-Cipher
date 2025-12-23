@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hill Cipher Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Main Heading -->
+    <div class="head">
+        <header>
+            <h1>Hill Cipher</h1>
+        </header>
+    </div>
+
+    <!-- PlainText Input Section -->
+    <main>
+        <div class="input">
+            <div class="input-box">
+                <span class="step">Step 1</span>
+                <h3>PlainText or CipherText Input</h3>
+            </div>
+            <textarea id="input-text" placeholder="Type your plaintext or ciphertext here...."></textarea>
+        </div>
+
+    <!-- Encrption Key Input Section -->
+        <div class="input">
+            <div class="input-box">
+                <span class="step">Step 2</span>
+                <h3>Encryption Key (Matrix Form)</h3>
+            </div>
+
+            <div class="matrix">
+                <table id="key-matrix">
+                    <tr>
+                        <td><input type="number" class="key-input" id="k1" placeholder="0"></td>
+                        <td><input type="number" class="key-input" id="k2" placeholder="0"></td>
+                        <td><input type="number" class="key-input" id="k3" placeholder="0"></td>
+                    </tr>
+                
+                    <tr>
+                        <td><input type="number" class="key-input" id="k4" placeholder="0"></td>
+                        <td><input type="number" class="key-input" id="k5" placeholder="0"></td>
+                        <td><input type="number" class="key-input" id="k6" placeholder="0"></td>
+                    </tr>
+
+                    <tr>
+                        <td><input type="number" class="key-input" id="k7" placeholder="0"></td>
+                        <td><input type="number" class="key-input" id="k8" placeholder="0"></td>
+                        <td><input type="number" class="key-input" id="k9" placeholder="0"></td>
+                    </tr>
+                </table>
+                <p class="note">Note: Please enter an invertible key matrix for decryption.</p>
+            </div>
+        </div>
+
+        <!-- Encrypt or Decrypt Section -->
+        <div class="choice">
+            <button id="encrypt-btn" class="encrypt">Encrypt Text</button>
+            <button id="decrypt-btn" class="decrypt">Decrypt Text</button>
+        </div>
+
+        <!-- Output Section -->
+        <div class="result-container">
+            <h3>Output</h3>
+            <div id="output" class="output-text">Waiting for input....</div>
+        </div>
+    </main>
+    
+    <!-- Footer Section -->
+    <footer>
+        <p>Group Project by:
+            <ul>
+                <li>Muzammil Khaliq</li>
+                <li>Muhammad Tahir</li>
+                <li>Mohammad Saad Shafique</li>
+                <li>Mubashir Nazir</li>
+            </ul>
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
